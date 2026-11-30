@@ -280,13 +280,13 @@ project-ba/
         ├── README.md
         ├── I-business-context.md
         ├── II-business-needs-problems-objectives.md
-        └──  III-as-is-process-analysis.md
+        └── III-as-is-process-analysis.md
         
 ```
 
 ### Related Content
 
-- **LinkedIn:** [Rockstar Games Analysis Before GTA 6 PC (Pt. 2) — Insert LinkedIn Post URL]
+- **LinkedIn:** [Rockstar Games Analysis Before GTA 6 PC (Pt. 2) - As-Is BPMN Process](https://www.linkedin.com/posts/raven-rubin_businessanalysis-bpmn-rockstargames-share-7532781292506001408-2ZL4/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEvlUFQBrsjqkI6ggIYgc8axm-0DhASciQ4)
 - **BPMN Tool:** [Camunda Modeler](https://camunda.com/download/modeler/)
 
 ---
