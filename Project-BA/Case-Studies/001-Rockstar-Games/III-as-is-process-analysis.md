@@ -54,7 +54,7 @@ The process concludes with the initial handover to player support and live opera
 ### As-Is Process Model
 
 <p align="center">
-  <img src="src/Rockstar-As-Is-BPMN.png" alt="Rockstar Games Major Game Release Planning and Launch - As-Is BPMN Diagram" width="100%">
+  <img src="src/001 - Rockstar Games - BPMN(1).png" alt="Rockstar Games Major Game Release Planning and Launch - As-Is BPMN Diagram" width="100%">
 </p>
 
 **Diagram:** Major Game Release Planning and Launch — As-Is BPMN
