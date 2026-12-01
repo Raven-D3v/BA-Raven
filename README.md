@@ -110,6 +110,19 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
 
 ---
 
+## 🏛️ Freelance Enterprise Architecture Projects
+
+I create **ArchiMate diagrams that help clients visualize business processes, understand system relationships, and communicate complex enterprise architectures.**
+
+* 💼 **Client Projects:** Explore completed freelance architecture modeling projects.
+* ⭐ **Client Reviews:** Read feedback from clients about project quality, communication, and delivery.
+
+📐 [View Freelance ArchiMate Projects on Fiverr](https://www.fiverr.com/users/ravennn_kr/portfolio?)
+
+⭐ [Read Client Reviews](https://www.fiverr.com/ravennn_kr/do-archimate-architecture-diagram)
+
+---
+
 ## 📜 Certifications
 
 🎓 [View Certifications (LinkedIn)](https://www.linkedin.com/in/raven-rubin/details/certifications/)
