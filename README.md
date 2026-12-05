@@ -10,7 +10,10 @@
 
 <details>
 <summary>Click to Expand</summary>
-
+<table>
+  <tr>
+    <td width="70%">
+      
 ### Business Problems
 
 - **Unclear processes** make daily operations difficult to understand and manage.
@@ -23,6 +26,8 @@ I apply **Business Analysis, Business Process Modeling, and Systems Thinking** t
 
 My approach combines **BPMN, ArchiMate, process analysis, and improvement techniques** to connect business problems with practical solutions.
 
+---
+
 ### Impact & Next Steps
 
 * Developed **BPMN process models** to visualize workflows, dependencies, and team responsibilities.
@@ -31,6 +36,12 @@ My approach combines **BPMN, ArchiMate, process analysis, and improvement techni
 * Built independent case studies to analyze business processes across different industries.
 
 Next steps: Expand into **requirements engineering, process improvement, solution architecture, and enterprise analysis** through Project BA.
+    </td>
+    <td align="center" width="30%">
+      <img src="https://github.com/Raven-D3v/ProjectData/blob/1f0d39cb115a8f0fa829e2ce013d0070c52ee1f2/PrRaven-portrait.png.jpg" width="300"/>
+    </td>
+  </tr>
+</table>
 
 </details>
 
