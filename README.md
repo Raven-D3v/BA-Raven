@@ -86,7 +86,7 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
 
 ---
 
-## 🏛️ Freelance Enterprise Architecture Projects
+## 🏛️ Enterprise Architecture
 
 <details>
 <summary>Click to Expand</summary>
@@ -99,6 +99,8 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 📐 [View Freelance ArchiMate Projects on Fiverr](https://www.fiverr.com/users/ravennn_kr/portfolio?)
 
 ⭐ [Read Client Reviews](https://www.fiverr.com/ravennn_kr/do-archimate-architecture-diagram)
+
+<p align="center"> <img src="src/Fiverr-Archi-Reviews.png" alt="Archimate Client Reviews - FIverr" width="50%"></p>
 
 </details>
 
