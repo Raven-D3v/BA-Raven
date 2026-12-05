@@ -103,42 +103,56 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 
 <details>
 <summary>Click to Expand</summary>
-  
-- **Data Analytics**: Excel, SQL, Tableau, Power BI  
-- **Programming & Scripting**: Python, C++  
-- **AI & Machine Learning**: numpy, pandas, Tensorflow, Jupyter  
-- **Web Development**: HTML, CSS, JavaScript, Django  
-- **Automation & Bots**: Botpress, ManyChat  
-- **Others**: Git, GitHub, Canva
 
-### 💻 Tech Stack   
+### 🏛️ Business Analysis & Enterprise Architecture
+- **Business Analysis**: Business Needs Analysis, Problem Definition, Requirements Analysis, Stakeholder Analysis
+- **Process Analysis**: As-Is / To-Be Analysis, Gap Analysis, Process Decomposition, Workflow Mapping
+- **Enterprise Architecture**: ArchiMate, Business Architecture, Application Architecture, Technology Architecture
+- **Solution Design**: Solution Architecture, Business-to-Technology Alignment, System Integration Analysis
+- **Documentation**: Business Requirements, Process Documentation, Architecture Diagrams
+
+### 📊 Business Process Modeling & Improvement
+- **BPMN**: Business Process Modeling, Process Flows, Gateways, Events, Swimlanes
+- **Process Improvement**: Bottleneck Identification, Workflow Optimization, Process Standardization
+- **Modeling Tools**: Camunda Modeler, Archi, Lucidchart, PlantUML
+- **Analysis Techniques**: Root Cause Analysis, Gap Analysis, Business Process Decomposition
+
+### ⚙️ Systems Analysis & Technical Skills
+- **System Analysis**: Functional Requirements, System Workflows, Data Flow Analysis
+- **System Integration**: REST APIs, API Integration, Event-Driven Workflows
+- **Automation**: n8n, Google Apps Script, Workflow Orchestration
+- **Data Management**: SQL, Database Design Fundamentals, Supabase
+
+### 📈 Data Analysis & Reporting
+- **Spreadsheet Analysis**: Microsoft Excel, Google Sheets, PivotTables, Advanced Formulas
+- **Data Analysis**: SQL, Python, pandas
+- **Visualization**: Tableau, Excel Dashboards, Data Reporting
+
+### 💻 Documentation & Collaboration
+- **Documentation**: Microsoft Office, Google Workspace, Markdown
+- **Project Collaboration**: Git, GitHub
+- **Diagramming & Design**: Figma, Canva
+
+### 💻 Tech Stack
+
 <p align="center">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black"/>
-  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black"/>
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ArchiMate-Enterprise_Architecture-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BPMN-Process_Modeling-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Camunda-Modeler-FC5D0D?style=for-the-badge&logo=camunda&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Archi-Architecture_Modeling-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PlantUML-Diagramming-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Lucidchart-Diagramming-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
+
 
 </details>
 
