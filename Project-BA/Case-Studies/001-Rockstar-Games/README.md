@@ -91,11 +91,11 @@ For this case study, I selected **Major Game Release Planning and Launch** as th
 
 ## 3. As-Is BPMN — Understanding the Current Process
 
-\<text>**Objective:** Visualize how a major game release could currently operate and identify potential process gaps.\</text>
+<text>**Objective:** Visualize how a major game release could currently operate and identify potential process gaps.</text>
 
 ### As-Is Process Diagram
 
-\<p align="center">   \<img src="src/001 - Rockstar Games - BPMN(1).png" alt="Rockstar Games Major Game Release Planning and Launch - As-Is BPMN Diagram" width="100%"> \</p>
+<p align="center"> <img src="src/001 - Rockstar Games - BPMN(1).png" alt="Rockstar Games Major Game Release Planning and Launch - As-Is BPMN Diagram" width="100%"> \</p>
 
 **Modeling Tool:** Camunda Modeler
 
@@ -149,13 +149,13 @@ This became the primary direction for the proposed To-Be model.
 
 ## 4. To-Be BPMN — Designing the Improved Process
 
-\<text>**Objective:** Address the potential gaps identified in the As-Is process while maintaining the same overall process boundaries and participating business functions.\</text>
+<text>**Objective:** Address the potential gaps identified in the As-Is process while maintaining the same overall process boundaries and participating business functions.</text>
 
 ### To-Be Process Diagram
 
-\<p align="center">
-&#x20; \<img src="src/001 - Rockstar Games - To-Be - BPMN.png" alt="Rockstar Games Major Game Release Planning and Launch - To-Be BPMN Diagram" width="100%">
-\</p>
+<p align="center">
+&#x20; <img src="src/001 - Rockstar Games - To-Be - BPMN.png" alt="Rockstar Games Major Game Release Planning and Launch - To-Be BPMN Diagram" width="100%">
+</p>
 
 **Modeling Tool:** Camunda Modeler
 
