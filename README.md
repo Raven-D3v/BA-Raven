@@ -81,7 +81,7 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
   <tbody>
     <tr>
       <td>
-        <a href="https://github.com/Raven-D3v/BA-Raven/tree/main/Project-BA/Case-Studies/001-Rockstar-Games">
+        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
           001 Rockstar Games Analysis
         </a>
       </td>
@@ -93,8 +93,8 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
         </ul>
       </td>
       <td>
-        <a href="https://github.com/Raven-D3v/BA-Raven/blob/main/Project-BA/Case-Studies/001-Rockstar-Games/III-as-is-process-analysis.md">
-          <img src="./Project-BA/Case-Studies/001-Rockstar-Games/src/rockstar-as-is-bpmn.png" alt="Rockstar Games As-Is BPMN Diagram" width="500"/>
+        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
+          <img src="Project-BA/Case-Studies/001-Rockstar-Games/src/Rockstar-Banner.webp" alt="Rockstar Games Logo" width="500"/>
         </a>
       </td>
     </tr>
