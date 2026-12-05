@@ -40,36 +40,6 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
 <details>
 <summary>Click to Expand</summary>
 
-<!--Start of Rockstar Games-->
-<details>
-<summary> 001 Rockstar Games Analysis – Major Game Release Planning & Launch </summary>
-
-### Business Problem
-* Examine the complexity of coordinating a major game release.
-* Understand business needs, challenges, and process dependencies.
-* Identify potential gaps in release planning and execution.
-
-### Methodology
-* **Business Context:** Established the business environment and operational context.
-* **Business Needs, Problems & Objectives:** Defined the challenges and objectives of the analysis.
-* **As-Is Process Analysis:** Modeled the conceptual release workflow using BPMN.
-* Used **Camunda Modeler** to document activities, decision points, and process handoffs.
-
-### Skills Applied
-* Business Context Analysis
-* Business Needs & Problem Definition
-* Business Objectives Analysis
-* Business Process Analysis
-* BPMN & As-Is Process Modeling
-* Camunda Modeler
-
-### Results & Recommendations
-* Documented the business context and analysis scope.
-* Structured the business needs, problems, and objectives.
-* Visualized the conceptual release workflow through BPMN.
-* Established a foundation for further process analysis and improvement.
-
-### **Project Details:**
 <table>
   <thead>
     <tr>
@@ -79,6 +49,7 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
     </tr>
   </thead>
   <tbody>
+    <!--Start of Rockstar Games--> 
     <tr>
       <td>
         <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
@@ -87,9 +58,8 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
       </td>
       <td>
         <ul>
-          <li>Business context and operational overview.</li>
-          <li>Business needs, problems, and objectives.</li>
-          <li>Conceptual As-Is BPMN process analysis.</li>
+          Analyzes Rockstar Games’ business context and models As-Is/To-Be release processes to identify improvement opportunities.<br><br>
+          <em>Note: An independent conceptual case study, not Rockstar Games' actual internal processes.</em>
         </ul>
       </td>
       <td>
@@ -98,14 +68,9 @@ Next steps: Expand into **requirements engineering, process improvement, solutio
         </a>
       </td>
     </tr>
+    <!--End of Rockstar Games-->
   </tbody>
 </table>
-
-<em>Note: This is an independent conceptual case study and does not represent Rockstar Games' actual internal processes or verified operational practices.</em>
-
-</details>
-<!--End of Rockstar Games-->
-
 </details>
 
 ---
