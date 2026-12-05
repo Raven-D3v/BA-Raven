@@ -61,7 +61,7 @@ The process concludes with game publication and launch, followed by the completi
 ### To-Be Process Model
 
 <p align="center">
-  <img src="src/001 - Rockstar Games - BPMN(To-Be).png" alt="Rockstar Games Major Game Release Planning and Launch - To-Be BPMN Diagram" width="100%">
+  <img src="src/001 - Rockstar Games - To-Be - BPMN" alt="Rockstar Games Major Game Release Planning and Launch - To-Be BPMN Diagram" width="100%">
 </p>
 
 **Diagram:** Major Game Release Planning and Launch — To-Be BPMN
